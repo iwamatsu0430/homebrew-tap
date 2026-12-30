@@ -1,6 +1,6 @@
 cask "sockdock" do
-  version "0.3.0"
-  sha256 "7530f518e6e1796b6414c19680d456d1e823de23ba7c667c7e1fff3e1f4dbb93"
+  version "0.3.1"
+  sha256 "74cf316225242b87665005319e41b04ce4568fe8a7495a887c6cefa2312c25b4"
 
   url "https://github.com/iwamatsu0430/sock-dock-slack/releases/download/v#{version}/SockDock-#{version}.zip"
   name "SockDock"
